@@ -23,6 +23,13 @@ a robot policy learns to coordinate its full-body dynamics by jointly conditioni
 
 The framework currently focuses on **Unitree G1**, but is designed to be extensible to other humanoid or whole-body platforms.
 
+## Youbute Video
+
+[Watch the video on YouTube](https://www.youtube.com/watch?v=FIMD-Bb91pI)
+
+https://github.com/user-attachments/assets/b74929b9-98d9-4b71-987a-5cd700e8cce5
+
+
 ## News
 - (2026-06-03) Our work has been accepted by IEEE Robotics and Automation Letters (RA-L).
 
@@ -228,7 +235,8 @@ If you find this work useful for your research, please cite:
 }
 ```
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/FIMD-Bb91pI/0.jpg)]([https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE](https://www.youtube.com/watch?v=FIMD-Bb91pI))
+
+
 
 ## Star History
 
