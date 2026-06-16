@@ -228,6 +228,8 @@ If you find this work useful for your research, please cite:
 }
 ```
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/FIMD-Bb91pI/0.jpg)]([https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE](https://www.youtube.com/watch?v=FIMD-Bb91pI))
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=Renforce-Dynamics%2FMultiModalWBC&type=date&legend=top-left">
